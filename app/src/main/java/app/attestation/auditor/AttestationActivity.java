@@ -172,7 +172,9 @@ public final class AttestationActivity extends AppCompatActivity {
             "Pixel 11",
             "Pixel 11 Pro",
             "Pixel 11 Pro XL",
-            "Pixel 11 Pro Fold").contains(Build.MODEL);
+            "Pixel 11 Pro Fold",
+            // DiamaneOS
+            "The Fairphone (Gen. 6)").contains(Build.MODEL);
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
