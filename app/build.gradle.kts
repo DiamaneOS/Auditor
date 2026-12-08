@@ -48,8 +48,10 @@ android {
         applicationId = "de.diamaneos.auditor"
         minSdk = 33
         targetSdk = 37
-        versionCode = 93
-        versionName = versionCode.toString()
+        // DiamaneOS: upstream version x 100 + DiamaneOS revision (93.1 = 9301). Always higher than
+        // upstream's own numbers and only ever rising, as pairings refuse a lower version.
+        versionCode = 9301
+        versionName = "93.1"
     }
 
     buildTypes {
